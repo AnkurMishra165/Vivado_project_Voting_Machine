@@ -1,0 +1,25 @@
+# Vivado Specific
+*.bak
+*.backup
+*.log
+*.jou
+*.str
+*.cmd
+*.tcl
+*.rpt
+*.dcp
+*.runs/
+*.cache/
+*.xpr
+*.proj
+*.user
+*.swp
+*.tmp
+*.vivado
+
+# Operating System Specific
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.xdc
